@@ -1,0 +1,9 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "agentic-commands",
+  "owner": {"name": "Tesla2000"},
+  "description": "Shared Claude Code workflow commands: GitHub PR comments and CI fixes",
+  "plugins": [
+    {"name": "agentic-commands", "source": "./", "description": "Shared Claude Code workflow commands: GitHub PR comments and CI fixes"}
+  ]
+}
